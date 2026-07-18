@@ -2,11 +2,11 @@
 
 A machine learning pipeline predicting the viscosity of ionic liquids (ILs) from their molecular structure, built for a computational chemistry hackathon (DA1100 Quiz 2). Combines domain-informed chemical feature engineering with a tuned LightGBM/XGBoost ensemble.
 
-**Result: Class rank 10/52** — Public score: 0.69362, Private score: 0.69606 (OOF R² ≈ 0.943 on the blended ensemble).
+**Result: Class rank 10/52** : Public score: 0.69362, Private score: 0.69606 (OOF R² ≈ 0.943 on the blended ensemble).
 
 ## Problem
 
-Predict the viscosity of ionic liquids — a class of highly tunable, thermally stable materials relevant to greener industrial processes — from their cation/anion molecular structure (given as SMILES strings) and temperature. Viscosity governs how these fluids flow and transfer mass, making it a key property for real-world application design.
+Predict the viscosity of ionic liquids - a class of highly tunable, thermally stable materials relevant to greener industrial processes — from their cation/anion molecular structure (given as SMILES strings) and temperature. Viscosity governs how these fluids flow and transfer mass, making it a key property for real-world application design.
 
 ## Approach
 
@@ -66,12 +66,9 @@ Training data (`train.csv`, `test.csv`, `smiles.csv`) was provided by the hackat
 
 ## Tech Stack
 
-- LightGBM, XGBoost — gradient boosting base models
-- Optuna — Bayesian hyperparameter tuning
-- scikit-learn — Ridge blending, cross-validation, RandomForestRegressor (residual experiment)
-- RDKit — molecular structure parsing and descriptor calculation
+- LightGBM, XGBoost : gradient boosting base models
+- Optuna : Bayesian hyperparameter tuning
+- scikit-learn : Ridge blending, cross-validation, RandomForestRegressor (residual experiment)
+- RDKit : molecular structure parsing and descriptor calculation
 - pandas, NumPy
 
-## License
-
-MIT
